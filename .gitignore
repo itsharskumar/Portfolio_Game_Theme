@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Env files — NEVER commit real secrets
+.env
+.env.local
+.env.*.local
+# keep the template committed
+!.env.example
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.swo
+*.swp
+Thumbs.db
+
+# Misc
+*.local
+.eslintcache
